@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://intelise.lovable.app/sitemap.xml
+Sitemap: https://daniel-18212.github.io/pagina-intelisense/sitemap.xml
