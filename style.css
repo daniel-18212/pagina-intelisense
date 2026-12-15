@@ -1035,3 +1035,5 @@ h2 {
   .terminal-prompt { white-space: nowrap; }
   .footer { padding-bottom: 104px; }
 }
+
+.nowrap { white-space: nowrap; }
