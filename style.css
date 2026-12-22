@@ -1054,3 +1054,5 @@ h2 {
 .proposal-panel{border:1px solid rgba(34,197,94,.45);border-radius:22px;padding:34px;background:linear-gradient(135deg,rgba(34,197,94,.16),rgba(59,130,246,.08))}
 @media(max-width:980px){.feature-grid{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr 1fr}}
 @media(max-width:760px){.page-hero{padding:120px 0 50px}.feature-grid,.steps{grid-template-columns:1fr}.service-featured{padding-left:16px;padding-right:16px}.proposal-panel{padding:24px}}
+.svc-cta a{color:var(--text);text-decoration:underline;text-underline-offset:3px}
+.svc-cta a:hover{color:var(--accent)}
